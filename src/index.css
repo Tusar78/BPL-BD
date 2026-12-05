@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Sora:wght@100..800&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Sora:wght@100..800&display=swap');
 
 @import "tailwindcss";
 @plugin "daisyui";
@@ -7,14 +7,14 @@
 /* ============================
    FONT FACES
 ============================ */
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Sora:wght@100..800&display=swap');
 
 /* ============================
    THEME VARIABLES
 ============================ */
 @theme {
   /* --- Colors --- */
-  --color-primary: #131313;
+  --color-bpl: #131313;
+
   --color-lime: #E7FE29;
 
   /* --- Font Families --- */
@@ -164,5 +164,5 @@ body {
   font-family: var(--font-sora);
   font-weight: 400;
   font-size: var(--text-regular);
-  color: var(--color-primary);
+  color: var(--color-bpl);
 }
