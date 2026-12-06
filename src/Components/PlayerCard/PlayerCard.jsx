@@ -1,5 +1,4 @@
 import { Flag, User } from "lucide-react";
-import React from "react";
 
 const PlayerCard = ({ player }) => {
   console.log(player);
