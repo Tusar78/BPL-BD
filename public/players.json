@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Shakib Al Hasan",
+    "profile": "https://api.bdcrictime.com/players/348.png",
+    "country": "Bangladesh",
+    "type": "All-Rounder",
+    "rating": 98,
+    "batting": "Left-Hand-Bat",
+    "price": 15000000
+  },
+  {
+    "id": 2,
+    "name": "Mustafizur Rahman",
+    "profile": "https://api.bdcrictime.com/players/1745.png",
+    "country": "Bangladesh",
+    "type": "Bowler",
+    "rating": 94,
+    "batting": "Left-Hand-Bat",
+    "price": 12000000
+  },
+  {
+    "id": 3,
+    "name": "Litton Das",
+    "profile": "https://api.bdcrictime.com/players/37360.png",
+    "country": "Bangladesh",
+    "type": "Wicket-Keeper",
+    "rating": 92,
+    "batting": "Right-Hand-Bat",
+    "price": 11000000
+  },
+  {
+    "id": 4,
+    "name": "Mehidy Hasan Miraz",
+    "profile": "https://api.bdcrictime.com/players/55142.png",
+    "country": "Bangladesh",
+    "type": "All-Rounder",
+    "rating": 93,
+    "batting": "Right-Hand-Bat",
+    "price": 11500000
+  },
+  {
+    "id": 5,
+    "name": "Taskin Ahmed",
+    "profile": "https://api.bdcrictime.com/players/360.png",
+    "country": "Bangladesh",
+    "type": "Bowler",
+    "rating": 91,
+    "batting": "Right-Hand-Bat",
+    "price": 10000000
+  },
+  {
+    "id": 6,
+    "name": "Najmul Hossain Shanto",
+    "profile": "https://api.bdcrictime.com/players/1017.png",
+    "country": "Bangladesh",
+    "type": "Batter",
+    "rating": 89,
+    "batting": "Left-Hand-Bat",
+    "price": 9500000
+  },
+  {
+    "id": 7,
+    "name": "Towhid Hridoy",
+    "profile": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/67719.png",
+    "country": "Bangladesh",
+    "type": "Batter",
+    "rating": 88,
+    "batting": "Right-Hand-Bat",
+    "price": 8500000
+  },
+  {
+    "id": 8,
+    "name": "Tanzid Hasan Tamim",
+    "profile": "https://api.bdcrictime.com/players/63742.png",
+    "country": "Bangladesh",
+    "type": "Batter",
+    "rating": 86,
+    "batting": "Left-Hand-Bat",
+    "price": 7500000
+  },
+  {
+    "id": 9,
+    "name": "Soumya Sarkar",
+    "profile": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/61831.png",
+    "country": "Bangladesh",
+    "type": "All-Rounder",
+    "rating": 85,
+    "batting": "Left-Hand-Bat",
+    "price": 7000000
+  }
+]
