@@ -27,11 +27,11 @@ const navItems = [
 const Navbar = () => {
   return (
     <>
-      <section className="section-navbar">
-        <div className="container-regular">
-          <div className="padding-global">
+      <section className="section-navbar pt-4">
+        <div className="global-padding">
+          <div className="container-regular">
             <div className="navigation_content">
-              <div className="navbar justify-between">
+              <div className="navbar justify-between p-0">
                 <div className="navbar-start">
                   <div className="dropdown">
                     <div
