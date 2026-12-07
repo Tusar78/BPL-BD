@@ -1,9 +1,25 @@
 import { Flag, User } from "lucide-react";
 
-const PlayerCard = ({ player }) => {
-  console.log(player);
+const PlayerCard = ({
+  player,
+  setCoin,
+  coin,
+  handleSelectItem,
+  isSelected,
+}) => {
+  const { id, name, profile, country, batting, price, rating, type } = player;
 
-  const { name, profile, country, batting, price, rating, type } = player;
+  const handleSelectedPlayer = () => {
+    if (coin < price) {
+      alert(`You need ${price - coin} more coins`);
+      return;
+    }
+    const added = handleSelectItem(id);
+    if (added) {
+      setCoin(coin - price);
+      alert(`${name} is Selected`);
+    }
+  };
 
   return (
     <div className="p-4 lg:p-6 border border-bpl/10 rounded-2xl flex flex-col gap-6 justify-between">
@@ -37,12 +53,15 @@ const PlayerCard = ({ player }) => {
           </div>
           <div className="flex justify-between items-center">
             <span className="text-regular font-semibold">Price: {price}</span>
-            <button className="btn btn-outline text-small font-normal border-bpl/10 hover:bg-bplSec">
-              Choose Player
+            <button
+              onClick={handleSelectedPlayer}
+              className="btn btn-outline text-small font-normal border-bpl/10 hover:bg-bplSec"
+              disabled={isSelected}
+            >
+              {isSelected ? "Selected" : "Choose Player"}
             </button>
           </div>
         </div>
-        <div></div>
       </div>
     </div>
   );

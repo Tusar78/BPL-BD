@@ -2,7 +2,7 @@ import { buttonBg, ctaBg } from "../../assets/Images";
 
 const CTA = () => {
   return (
-    <div className="CTA">
+    <div className="CTA absolute -top-48 w-full">
       <div className="global-padding">
         <div className="container-regular">
           <div className="cta_content">
@@ -28,7 +28,7 @@ const CTA = () => {
                     />
                     <input
                       type="submit"
-                      className="h-14 px-[30px] py-4 text-regular font-bold rounded-xl cursor-pointer"
+                      className="h-14 px-[30px] py-4 text-regular font-bold rounded-xl cursor-pointer shadow-[inset_4px_4px_20px_0_rgba(19,19,19,0.20)]"
                       style={{ background: `url(${buttonBg})` }}
                       value="Subscribe"
                     />

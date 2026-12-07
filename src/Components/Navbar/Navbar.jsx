@@ -1,30 +1,7 @@
 import { dollarIcon, logo } from "../../assets/Images";
 import "./Navbar.css";
 
-const navItems = [
-  {
-    id: 1,
-    name: "Home",
-    path: "/",
-  },
-  {
-    id: 2,
-    name: "Fixture",
-    path: "/fixture",
-  },
-  {
-    id: 3,
-    name: "Teams",
-    path: "/teams",
-  },
-  {
-    id: 4,
-    name: "Schedules",
-    path: "/schedules",
-  },
-];
-
-const Navbar = () => {
+const Navbar = ({ navItems, coin }) => {
   return (
     <>
       <section className="section-navbar pt-4">
@@ -98,7 +75,7 @@ const Navbar = () => {
                   <div className="">
                     <a className="border border-outline border-bpl/10 flex gap-2.5 rounded-xl px-4 py-3 md:px-5 md:py-4 text-regular font-semibold cursor-pointer hover:bg-bpl/2">
                       <div className="flex items-center gap-0.5">
-                        <span>0</span>
+                        <span>{coin}</span>
                         <span>Coin</span>
                       </div>
                       <img

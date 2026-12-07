@@ -3,44 +3,46 @@ import "./App.css";
 import Hero from "./Components/Hero/Hero";
 import Navbar from "./Components/Navbar/Navbar";
 import Players from "./Components/Players/Players";
-import { Suspense } from "react";
+import { Suspense, useState } from "react";
 import Footer from "./Components/Footer/Footer";
 
+const navItems = [
+  {
+    id: 1,
+    name: "Home",
+    path: "/",
+  },
+  {
+    id: 2,
+    name: "Fixture",
+    path: "/fixture",
+  },
+  {
+    id: 3,
+    name: "Teams",
+    path: "/teams",
+  },
+  {
+    id: 4,
+    name: "Schedules",
+    path: "/schedules",
+  },
+];
+
 const App = () => {
-  const playersJSON = axios.get("players.json");
-//   const navItems = [
-//   {
-//     id: 1,
-//     name: "Home",
-//     path: "/",
-//   },
-//   {
-//     id: 2,
-//     name: "Fixture",
-//     path: "/fixture",
-//   },
-//   {
-//     id: 3,
-//     name: "Teams",
-//     path: "/teams",
-//   },
-//   {
-//     id: 4,
-//     name: "Schedules",
-//     path: "/schedules",
-//   },
-// ];
+  const [playersJSON] = useState(() => axios.get("players.json"));
+  const [coin, setCoin] = useState(950);
 
   return (
     <div>
-      <Navbar />
+      <Navbar coin={coin} navItems={navItems} />
       <Hero />
       <Suspense
         fallback={<span className="loading loading-bars loading-lg"></span>}
       >
-        <Players playersJSON={playersJSON} />
+        <Players setCoin={setCoin} coin={coin} playersJSON={playersJSON} />
       </Suspense>
-      <Footer />
+      <Footer navItems={navItems} />
     </div>
   );
 };
