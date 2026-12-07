@@ -1,4 +1,5 @@
 import { Flag, User } from "lucide-react";
+import { toast } from "sonner";
 
 const PlayerCard = ({
   player,
@@ -11,13 +12,13 @@ const PlayerCard = ({
 
   const handleSelectedPlayer = () => {
     if (coin < price) {
-      alert(`You need ${price - coin} more coins`);
+      toast.error(`You need ${price - coin} more coins`);
       return;
     }
     const added = handleSelectItem(id);
     if (added) {
       setCoin(coin - price);
-      alert(`${name} is Selected`);
+      toast.success(`${name} is Selected`);
     }
   };
 

@@ -5,6 +5,7 @@ import Navbar from "./Components/Navbar/Navbar";
 import Players from "./Components/Players/Players";
 import { Suspense, useState } from "react";
 import Footer from "./Components/Footer/Footer";
+import { Toaster } from "sonner";
 
 const navItems = [
   {
@@ -35,6 +36,8 @@ const App = () => {
 
   return (
     <div>
+      {/* Add Toaster once at the top level */}
+      <Toaster position="top-right" closeButton richColors />
       <Navbar coin={coin} navItems={navItems} />
       <Hero />
       <Suspense

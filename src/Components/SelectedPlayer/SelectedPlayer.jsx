@@ -3,8 +3,6 @@ import "./SelectedPlayer.css";
 import { Trash } from "lucide-react";
 
 const SelectedPlayer = ({ selectedItems, handleRemoveItem, handleCoin }) => {
-  console.log(selectedItems);
-
   const handleDelete = (id, price) => {
     handleRemoveItem(id);
     handleCoin(price);

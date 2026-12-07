@@ -2,6 +2,7 @@ import React, { use, useState } from "react";
 import "./Players.css";
 import PlayerCard from "../PlayerCard/PlayerCard";
 import SelectedPlayer from "../SelectedPlayer/SelectedPlayer";
+import { toast } from "sonner";
 
 const Players = ({ playersJSON, coin, setCoin }) => {
   const playersResponse = use(playersJSON);
@@ -17,7 +18,7 @@ const Players = ({ playersJSON, coin, setCoin }) => {
 
   const handleSelectItem = (id) => {
     if (selectedItems.length >= 6) {
-      alert("You can only select up to 6 players");
+      toast.error('You can only select up to 6 players');
       return false;
     }
     const player = playersData.find((player) => player.id === id);
